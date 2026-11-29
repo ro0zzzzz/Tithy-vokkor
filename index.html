@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tithy Chakraborty · AI Video Editor</title>
+<meta name="description" content="Tithy Chakraborty, AI video editor. I shape attention through pacing, motion and composition.">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<i id="prog"></i>
+<nav id="nav"><b>tithy chakraborty</b><div><a href="#work">Work</a><a href="#about">About</a><a href="#contact" class="cta">Let’s talk</a></div></nav>
+
+<header class="hero" id="top">
+  <div class="stage" id="stage">
+    <svg class="lanyard" aria-hidden="true"><path id="strapPath" class="lanyard__strap" d=""/><text class="lanyard__text"><textPath href="#strapPath" id="strapText"></textPath></text></svg>
+    <div class="card" id="card" role="img" aria-label="ID card. You can drag it.">
+      <div class="card__inner">
+        <div class="card__clip" aria-hidden="true"><span></span></div>
+        <div class="card__slot" aria-hidden="true"></div>
+        <div class="card__head"><span>CREW PASS</span><span class="card__rec"><i></i>REC</span></div>
+        <div class="card__photo"><img id="cardPhoto" alt="" draggable="false"><span class="card__corner tl"></span><span class="card__corner tr"></span><span class="card__corner bl"></span><span class="card__corner br"></span></div>
+        <div class="card__role" id="cardRole"></div>
+        <div class="card__name" id="cardName"></div>
+        <div class="card__foot" aria-hidden="true"><span class="card__code" id="cardCode"></span><span class="card__bars"></span></div>
+        <div class="card__holo" aria-hidden="true"></div>
+      </div>
+    </div>
+    <p class="hint" id="hint">Grab the card ↑</p>
+  </div>
+  <button id="replay" hidden></button>
+  <div class="hero__txt">
+    <span class="badge">Available for new projects</span>
+    <h1 id="name"></h1>
+    <p id="tag"></p>
+    <div class="btns"><a class="btn y" href="#work">See my work</a><a class="btn" href="#contact">Start a project</a></div>
+    <div class="tools" id="tools"></div>
+  </div>
+</header>
+
+<div class="strip"><div id="skills"></div></div>
+
+<section id="work">
+  <p class="lbl">01 — Selected work</p>
+  <h2>Selected cuts.</h2>
+  <h3>Long-form</h3><div class="rail" id="long"></div>
+  <h3>Shorts</h3><div class="rail s" id="short"></div>
+</section>
+
+<section id="about" class="about">
+  <div class="reveal" id="reveal">
+    <div class="reveal__frame" id="frame">
+      <img id="normal" alt="Tithy Chakraborty" draggable="false">
+      <div class="reveal__hero" id="heroLayer"><img id="hero" alt="" draggable="false"></div>
+      <span class="reveal__ring" id="ring"></span>
+    </div>
+    <p class="reveal__hint">Hover the photo</p>
+  </div>
+  <div>
+    <p class="lbl">02 — About</p>
+    <h2>I build edits around attention.</h2>
+    <p id="bio" class="bio"></p>
+    <div class="pills" id="pills"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <p class="lbl">03 — Contact</p>
+    <h2>Let’s make something worth watching.</h2>
+    <div class="row"><span id="mail"></span><button id="copy" type="button">Copy</button></div>
+    <div class="row"><span>WhatsApp</span><a id="wa" class="btn y" target="_blank" rel="noopener">Chat now</a></div>
+    <div class="socials" id="socials"></div>
+  </div>
+</section>
+
+<iframe class="venom-frame" id="venomFrame" title="Let's collab button" aria-hidden="true" tabindex="-1"></iframe>
+<a class="venom-hit" id="venomHit">let’s collab</a>
+<p id="status" hidden></p>
+<div id="cur" aria-hidden="true"><i class="halo"></i><i class="ring"></i><i class="dot"></i></div>
+
+<!-- Goo button: Venom Button by exteestudio (MIT), see collab/LICENSE -->
+<script src="script.js"></script>
+<script src="idcard.js"></script>
+<script src="reveal.js"></script>
+<script src="collab.js"></script>
+<script src="fx.js"></script>
+</body>
+</html>
