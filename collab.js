@@ -2,7 +2,7 @@
 /* ===== Change here ===== */
   const CONFIG = {
     label: "let’s collab",                 // text on the pill
-    link: "#contact",   // where a click goes (WhatsApp, email, #contact, a form...)
+    link: "https://wa.me/8801829796335?text=Hi%20Tithy%2C%20I%27d%20like%20to%20collab!",   // where a click goes (WhatsApp, email, #contact, a form...)
     // On a real site, turn this on: slow graphics chips then get the light CSS pill instead, so the page never lags.
     // It's off in this demo so you always see the 3D on a computer.
     speedTest: true,
